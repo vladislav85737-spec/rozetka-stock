@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-22 21:04">
+  <shop>
+    <name>Akidal Shop</name>
+    <company>Akidal Shop</company>
+    <currencies>
+      <currency id="UAH" rate="1" />
+    </currencies>
+    <categories>
+      <category id="3629929" rz_id="4634865">Взуття демісезон (кросівки)</category>
+    </categories>
+    <offers>
+      <offer id="68945699" available="false">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3629929</categoryId>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-0008f1f29b7519a50213cb57d084d745.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-2886ec5f73df0321444191e5150eea41.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-75cb0a90b6e7932973100b834562fbb4.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-aad91c3a79e0f86012856338deb14598.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-17c57c6ef9534f8c3c57bda1ba50f10f.jpg</picture>
+        <vendor>Violeta</vendor>
+        <stock_quantity>0</stock_quantity>
+        <name>Чоловічі кросівки Violeta 40 білі літні (5782)</name>
+        <name_ua>Чоловічі кросівки Violeta 40 білі літні (5782)</name_ua>
+        <description>5782 Довжина устілки:
+40 - 25,5 см, 41 - 26 см, 42 - 26,5 см, 43 - 27 см, 44 - 27,5 см
+•
+Матеріал верху: текстиль, гумові вставки, замша
+•
+Матеріал підошви: силікон</description>
+        <param name="Матеріал верху">Текстиль;Гума;Екозамша</param>
+        <param name="Матеріал підкладки">Текстиль</param>
+        <param name="Матеріал підошви">Силікон</param>
+        <param name="Призначення">Повсякденні</param>
+        <param name="Особливості">Маломірна модель (менше на розмір)</param>
+        <param name="Розмір">40</param>
+        <param name="Сезон">Літній;Осінній;Весняний</param>
+        <param name="Країна-виробник товару">Китай</param>
+        <param name="Колір">Білий</param>
+      </offer>
+      <offer id="68945709" available="true">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3629929</categoryId>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-0008f1f29b7519a50213cb57d084d745.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-2886ec5f73df0321444191e5150eea41.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-75cb0a90b6e7932973100b834562fbb4.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-aad91c3a79e0f86012856338deb14598.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-17c57c6ef9534f8c3c57bda1ba50f10f.jpg</picture>
+        <vendor>Violeta</vendor>
+        <stock_quantity>1</stock_quantity>
+        <name>Чоловічі кросівки Violeta 41 білі літні (5782)</name>
+        <name_ua>Чоловічі кросівки Violeta 41 білі літні (5782)</name_ua>
+        <description>5782 Довжина устілки:
+40 - 25,5 см, 41 - 26 см, 42 - 26,5 см, 43 - 27 см, 44 - 27,5 см
+•
+Матеріал верху: текстиль, гумові вставки, замша
+•
+Матеріал підошви: силікон</description>
+        <param name="Матеріал верху">Текстиль;Гума;Екозамша</param>
+        <param name="Матеріал підкладки">Текстиль</param>
+        <param name="Матеріал підошви">Силікон</param>
+        <param name="Призначення">Повсякденні</param>
+        <param name="Особливості">Маломірна модель (менше на розмір)</param>
+        <param name="Розмір">41</param>
+        <param name="Сезон">Літній;Осінній;Весняний</param>
+        <param name="Країна-виробник товару">Китай</param>
+        <param name="Колір">Білий</param>
+      </offer>
+      <offer id="68945710" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3629929</categoryId>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-0008f1f29b7519a50213cb57d084d745.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-2886ec5f73df0321444191e5150eea41.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-75cb0a90b6e7932973100b834562fbb4.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-aad91c3a79e0f86012856338deb14598.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-17c57c6ef9534f8c3c57bda1ba50f10f.jpg</picture>
+        <vendor>Violeta</vendor>
+        <stock_quantity>0</stock_quantity>
+        <name>Чоловічі кросівки Violeta 42 білі літні (5782)</name>
+        <name_ua>Чоловічі кросівки Violeta 42 білі літні (5782)</name_ua>
+        <description>5782 Довжина устілки:
+40 - 25,5 см, 41 - 26 см, 42 - 26,5 см, 43 - 27 см, 44 - 27,5 см
+•
+Матеріал верху: текстиль, гумові вставки, замша
+•
+Матеріал підошви: силікон</description>
+        <param name="Матеріал верху">Текстиль;Гума;Екозамша</param>
+        <param name="Матеріал підкладки">Текстиль</param>
+        <param name="Матеріал підошви">Силікон</param>
+        <param name="Призначення">Повсякденні</param>
+        <param name="Особливості">Маломірна модель (менше на розмір)</param>
+        <param name="Розмір">42</param>
+        <param name="Сезон">Літній;Осінній;Весняний</param>
+        <param name="Країна-виробник товару">Китай</param>
+        <param name="Колір">Білий</param>
+      </offer>
+      <offer id="68945713" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3629929</categoryId>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-0008f1f29b7519a50213cb57d084d745.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-2886ec5f73df0321444191e5150eea41.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-75cb0a90b6e7932973100b834562fbb4.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-aad91c3a79e0f86012856338deb14598.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-17c57c6ef9534f8c3c57bda1ba50f10f.jpg</picture>
+        <vendor>Violeta</vendor>
+        <stock_quantity>0</stock_quantity>
+        <name>Чоловічі кросівки Violeta 43 білі літні (5782)</name>
+        <name_ua>Чоловічі кросівки Violeta 43 білі літні (5782)</name_ua>
+        <description>5782 Довжина устілки:
+40 - 25,5 см, 41 - 26 см, 42 - 26,5 см, 43 - 27 см, 44 - 27,5 см
+•
+Матеріал верху: текстиль, гумові вставки, замша
+•
+Матеріал підошви: силікон</description>
+        <param name="Матеріал верху">Текстиль;Гума;Екозамша</param>
+        <param name="Матеріал підкладки">Текстиль</param>
+        <param name="Матеріал підошви">Силікон</param>
+        <param name="Призначення">Повсякденні</param>
+        <param name="Особливості">Маломірна модель (менше на розмір)</param>
+        <param name="Розмір">43</param>
+        <param name="Сезон">Літній;Осінній;Весняний</param>
+        <param name="Країна-виробник товару">Китай</param>
+        <param name="Колір">Білий</param>
+      </offer>
+      <offer id="115671817" available="true">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3629929</categoryId>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-0008f1f29b7519a50213cb57d084d745.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-2886ec5f73df0321444191e5150eea41.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-75cb0a90b6e7932973100b834562fbb4.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-aad91c3a79e0f86012856338deb14598.jpg</picture>
+        <picture>https://pricecreator.rozetka.com.ua/uploads/28233/item/original/i68945699-17c57c6ef9534f8c3c57bda1ba50f10f.jpg</picture>
+        <vendor>Violeta</vendor>
+        <stock_quantity>1</stock_quantity>
+        <name>Чоловічі кросівки Violeta 44 білі літні (5782)</name>
+        <name_ua>Чоловічі кросівки Violeta 44 білі літні (5782)</name_ua>
+        <description>5782 Довжина устілки:
+40 - 25,5 см, 41 - 26 см, 42 - 26,5 см, 43 - 27 см, 44 - 27,5 см
+•
+Матеріал верху: текстиль, гумові вставки, замша
+•
+Матеріал підошви: силікон</description>
+        <param name="Матеріал верху">Текстиль;Гума;Екозамша</param>
+        <param name="Матеріал підкладки">Текстиль</param>
+        <param name="Матеріал підошви">Силікон</param>
+        <param name="Призначення">Повсякденні</param>
+        <param name="Особливості">Маломірна модель (менше на розмір)</param>
+        <param name="Розмір">44</param>
+        <param name="Сезон">Літній;Осінній;Весняний</param>
+        <param name="Країна-виробник товару">Китай</param>
+        <param name="Колір">Білий</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
