@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-23 14:49">
+<yml_catalog date="2026-12-23 17:48">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -4101,11 +4101,11 @@
         <vendor>Dest</vendor>
         <param name="Розмір">44</param>
       </offer>
-      <offer id="140704442" available="true">
+      <offer id="140704442" available="false">
         <price>2000</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 45 (5913)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">45</param>
@@ -4213,7 +4213,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 42 (5917)</name>
         <vendor>Ufopp</vendor>
         <param name="Розмір">42</param>
@@ -4231,7 +4231,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 44 (5917)</name>
         <vendor>Ufopp</vendor>
         <param name="Розмір">44</param>
@@ -4438,7 +4438,7 @@
         <price>2000</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 39 (5913)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">39</param>
