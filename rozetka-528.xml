@@ -1,7 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 14:09">
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-23 14:49">
   <shop>
     <name>Akidal Shop</name>
+    <company>Akidal Shop</company>
+    <currencies>
+      <currency id="UAH" rate="1" />
+    </currencies>
     <categories>
       <category id="3629929" rz_id="4634865">Взуття демісезон (кросівки)</category>
       <category id="3832911" rz_id="4634865">Взуття (зима)</category>
@@ -10,6 +14,8 @@
     </categories>
     <offers>
       <offer id="67848755" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli Track 41 бежеві демісезонні (5426)</name>
@@ -17,6 +23,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="67848790" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli Track 42 бежеві демісезонні (5426)</name>
@@ -24,6 +32,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="67848792" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli Track 43 бежеві демісезонні (5426)</name>
@@ -31,6 +41,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="67848797" available="true">
+        <price>1150</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli Track 44 бежеві демісезонні (5426)</name>
@@ -38,6 +51,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="67848800" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli Track 45 бежеві демісезонні (5426)</name>
@@ -45,6 +60,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="67893797" available="true">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки KMB 40 чорні з хакі демісезонні (5420)</name>
@@ -52,6 +70,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="67893869" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки KMB 41 чорні з хакі демісезонні (5420)</name>
@@ -59,6 +79,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="67893874" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки KMB 42 чорні з хакі демісезонні (5420)</name>
@@ -66,6 +88,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="67893878" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки KMB 43 чорні з хакі демісезонні (5420)</name>
@@ -73,6 +97,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="67893880" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки KMB 44 чорні з хакі демісезонні (5420)</name>
@@ -80,6 +106,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="67893887" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки KMB 45 чорні з хакі демісезонні (5420)</name>
@@ -87,6 +115,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="68943018" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 різнокольорові літні (5724)</name>
@@ -94,6 +125,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="68943258" available="true">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 чорні демісезонні (5672)</name>
@@ -101,6 +134,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="68943272" available="true">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 чорні демісезонні (5672)</name>
@@ -108,6 +143,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="68943275" available="true">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні демісезонні (5672)</name>
@@ -115,6 +152,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="68943277" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 чорні демісезонні (5672)</name>
@@ -122,6 +161,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="68943280" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 чорні демісезонні (5672)</name>
@@ -129,6 +170,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="68945699" available="false">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 40 білі літні (5782)</name>
@@ -136,6 +179,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="68945709" available="true">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Violeta 41 білі літні (5782)</name>
@@ -143,6 +188,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="68945710" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 42 білі літні (5782)</name>
@@ -150,6 +197,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="68945713" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 43 білі літні (5782)</name>
@@ -157,6 +206,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="70134924" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 різнокольорові літні (5724)</name>
@@ -164,6 +216,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="70134926" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 46 різнокольорові літні (5724)</name>
@@ -171,6 +226,9 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="70134934" available="true">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 білі демісезонні (5734)</name>
@@ -178,6 +236,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="70134952" available="false">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 білі демісезонні (5734)</name>
@@ -185,6 +246,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="70134954" available="false">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 білі демісезонні (5734)</name>
@@ -192,6 +256,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="70134957" available="true">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 білі демісезонні (5734)</name>
@@ -199,6 +266,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="70134960" available="false">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 46 білі демісезонні (5734)</name>
@@ -206,6 +276,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="70134964" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 чорні демісезонні (5733)</name>
@@ -213,6 +285,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="70134966" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні демісезонні (5733)</name>
@@ -220,6 +294,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="70134967" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 чорні демісезонні (5733)</name>
@@ -227,6 +303,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="70135227" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 чорні демісезонні (5733)</name>
@@ -234,6 +312,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="70135240" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Stilli 46 чорні демісезонні (5733)</name>
@@ -241,6 +321,9 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="70307075" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 різнокольорові літні (5724)</name>
@@ -248,6 +331,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="74065346" available="true">
+        <price>1400</price>
+        <price_old>2200</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Diya 40 чорні зима (5609)</name>
@@ -255,6 +341,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="74065370" available="false">
+        <price>2200</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Diya 41 чорні зима (5609)</name>
@@ -262,6 +350,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="74065371" available="false">
+        <price>2200</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Diya 42 чорні зима (5609)</name>
@@ -269,6 +359,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="74065373" available="false">
+        <price>2200</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Diya 43 чорні зима (5609)</name>
@@ -276,6 +368,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="74065374" available="false">
+        <price>1400</price>
+        <price_old>2200</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Diya 44 чорні зима (5609)</name>
@@ -283,6 +378,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="74065375" available="false">
+        <price>2200</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Diya 45 чорні зима (5609)</name>
@@ -290,6 +387,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="76555685" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 різнокольорові літні (5724)</name>
@@ -297,6 +397,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="78405739" available="true">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 білі демісезонні (5734)</name>
@@ -304,6 +407,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="78405747" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 чорні демісезонні (5733)</name>
@@ -311,6 +416,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="79401406" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 чорні демісезонні (5459)</name>
@@ -318,6 +425,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="79401504" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 чорні демісезонні (5459)</name>
@@ -325,6 +434,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="79401511" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні демісезонні (5459)</name>
@@ -332,6 +443,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="79401521" available="false">
+        <price>1700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 чорні демісезонні (5459)</name>
@@ -339,6 +452,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="79401530" available="false">
+        <price>1100</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 чорні демісезонні (5459)</name>
@@ -346,6 +462,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="80308399" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 різнокольорові літні (5724)</name>
@@ -353,6 +472,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="80334957" available="true">
+        <price>900</price>
+        <price_old>1350</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Violeta 40 сірі демісезонні (5482)</name>
@@ -360,6 +482,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="80334963" available="true">
+        <price>900</price>
+        <price_old>1350</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Violeta 41 сірі демісезонні (5482)</name>
@@ -367,6 +492,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="80334964" available="false">
+        <price>1350</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 42 сірі демісезонні (5482)</name>
@@ -374,6 +501,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="80334965" available="false">
+        <price>1350</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 43 сірі демісезонні (5482)</name>
@@ -381,6 +510,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="80334966" available="false">
+        <price>1350</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 44 сірі демісезонні (5482)</name>
@@ -388,6 +519,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="80334967" available="false">
+        <price>1350</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 45 сірі демісезонні (5482)</name>
@@ -395,6 +528,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="87743654" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 40 різнокольорові літні (5724)</name>
@@ -402,6 +538,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="87743836" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Stilli 40 бежеві літні (5725)</name>
@@ -409,6 +548,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="87744410" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 чорні літні (5723)</name>
@@ -416,6 +558,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="87744412" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 чорні літні (5723)</name>
@@ -423,6 +568,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="87744707" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 бежеві літні (5725)</name>
@@ -430,6 +578,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="87744708" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 бежеві літні (5725)</name>
@@ -437,6 +588,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="87744711" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 бежеві літні (5725)</name>
@@ -444,6 +598,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="87744714" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 бежеві літні (5725)</name>
@@ -451,6 +608,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="87744716" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 бежеві літні (5725)</name>
@@ -458,6 +618,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="87744718" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Stilli 46 бежеві літні (5725)</name>
@@ -465,6 +628,9 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="87848042" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 41 кольорові демісезонні (5721)</name>
@@ -472,6 +638,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="87848163" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 42 кольорові демісезонні (5721)</name>
@@ -479,6 +648,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="87848167" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 кольорові демісезонні (5721)</name>
@@ -486,6 +658,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="87848168" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 44 кольорові демісезонні (5721)</name>
@@ -493,6 +668,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="87848171" available="false">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 45 кольорові демісезонні (5721)</name>
@@ -500,6 +678,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="87848175" available="true">
+        <price>1400</price>
+        <price_old>2000</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 41 білі демісезонні (5722)</name>
@@ -507,6 +688,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="87848882" available="true">
+        <price>1400</price>
+        <price_old>2000</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 42 білі демісезонні (5722)</name>
@@ -514,6 +698,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="87848884" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 білі демісезонні (5722)</name>
@@ -521,6 +707,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="87848887" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 44 білі демісезонні (5722)</name>
@@ -528,6 +716,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="87848889" available="true">
+        <price>1400</price>
+        <price_old>2000</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 45 білі демісезонні (5722)</name>
@@ -535,6 +726,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="87849231" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 чорні демісезонні (5508)</name>
@@ -542,6 +735,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="87849239" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 чорні демісезонні (5508)</name>
@@ -549,6 +744,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="87849240" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні демісезонні (5508)</name>
@@ -556,6 +753,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="87849243" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 чорні демісезонні (5508)</name>
@@ -563,6 +762,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="87849246" available="true">
+        <price>1000</price>
+        <price_old>1600</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 45 чорні демісезонні (5508)</name>
@@ -570,6 +772,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="88195654" available="true">
+        <price>1500</price>
+        <price_old>2250</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 41 бежеві демісезонні (5599)</name>
@@ -577,6 +782,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="88195658" available="false">
+        <price>1500</price>
+        <price_old>2250</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 бежеві демісезонні (5599)</name>
@@ -584,6 +792,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="88195660" available="false">
+        <price>1500</price>
+        <price_old>2250</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 бежеві демісезонні (5599)</name>
@@ -591,6 +802,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="88195663" available="false">
+        <price>1500</price>
+        <price_old>2250</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 44 бежеві демісезонні (5599)</name>
@@ -598,6 +812,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="88195665" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 41 чорні демісезонні (5731)</name>
@@ -605,6 +822,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="88195670" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 42 чорні демісезонні (5731)</name>
@@ -612,6 +832,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="88195672" available="false">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 чорні демісезонні (5731)</name>
@@ -619,6 +842,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="88195673" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 44 чорні демісезонні (5731)</name>
@@ -626,6 +852,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="88195674" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Dest 41 бежеві демісезонні (5732)</name>
@@ -633,6 +862,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="88195678" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 42 бежеві демісезонні (5732)</name>
@@ -640,6 +872,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="88195679" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 43 бежеві демісезонні (5732)</name>
@@ -647,6 +882,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="88195680" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 44 бежеві демісезонні (5732)</name>
@@ -654,6 +892,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="88282091" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 41 чорні літні (5723)</name>
@@ -661,6 +902,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="88282094" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні літні (5723)</name>
@@ -668,6 +912,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327209" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 41 сірі демісезонні (5601)</name>
@@ -675,6 +921,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327221" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 сірі демісезонні (5601)</name>
@@ -682,6 +930,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327222" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 сірі демісезонні (5601)</name>
@@ -689,6 +939,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327224" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 44 сірі демісезонні (5601)</name>
@@ -696,6 +948,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327227" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 40 темно-сірі демісезонні (5741)</name>
@@ -703,6 +957,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="93327234" available="true">
+        <price>1500</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 40 сірі демісезонні (5601)</name>
@@ -710,6 +967,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="93327247" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 41 темно-сірі демісезонні (5741)</name>
@@ -717,6 +976,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327251" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 темно-сірі демісезонні (5741)</name>
@@ -724,6 +985,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327253" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 43 темно-сірі демісезонні (5741)</name>
@@ -731,6 +994,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327261" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 44 темно-сірі демісезонні (5741)</name>
@@ -738,6 +1003,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327275" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 41 білі демісезонні (5735)</name>
@@ -745,6 +1012,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327282" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 білі демісезонні (5735)</name>
@@ -752,6 +1021,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327285" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 білі демісезонні (5735)</name>
@@ -759,6 +1030,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327287" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Dest 44 білі демісезонні (5735)</name>
@@ -766,6 +1039,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327288" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі кросівки Dest 41 бежеві демісезонні (5736)</name>
@@ -773,6 +1048,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327294" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 бежеві демісезонні (5736)</name>
@@ -780,6 +1057,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327307" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі кросівки Dest 43 бежеві демісезонні (5736)</name>
@@ -787,6 +1066,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327312" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Dest 44 бежеві демісезонні (5736)</name>
@@ -794,6 +1075,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327317" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 41 чорні демісезонні (5737)</name>
@@ -801,6 +1084,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327331" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 чорні демісезонні (5737)</name>
@@ -808,6 +1093,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327332" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 43 чорні демісезонні (5737)</name>
@@ -815,6 +1102,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327335" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 44 чорні демісезонні (5737)</name>
@@ -822,6 +1111,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327384" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 41 білі демісезонні (5791)</name>
@@ -829,6 +1120,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327386" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 42 білі демісезонні (5791)</name>
@@ -836,6 +1129,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327387" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 43 білі демісезонні (5791)</name>
@@ -843,6 +1138,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327388" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 44 білі демісезонні (5791)</name>
@@ -850,6 +1147,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327390" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 45 білі демісезонні (5791)</name>
@@ -857,6 +1156,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="93327391" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 41 чорні демісезонні (5607)</name>
@@ -864,6 +1165,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327400" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 42 чорні демісезонні (5607)</name>
@@ -871,6 +1174,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327403" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 43 чорні демісезонні (5607)</name>
@@ -878,6 +1183,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327405" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 44 чорні демісезонні (5607)</name>
@@ -885,6 +1192,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327407" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 45 чорні демісезонні (5607)</name>
@@ -892,6 +1201,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="93327414" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки на затяжках Dest 40 чорні демісезонні (5607)</name>
@@ -899,6 +1210,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="93327684" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 40 білі із чорним зима (MW5051)</name>
@@ -906,27 +1219,36 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="93327705" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 42 білі із сірим зима (MW5060)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327707" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 43 білі із сірим зима (MW5060)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327709" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 44 білі із сірим зима (MW5060)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327713" available="false">
+        <price>1800</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 45 білі із сірим зима (MW5060)</name>
@@ -934,6 +1256,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="93327855" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 41 білі зима (MW5007)</name>
@@ -941,6 +1265,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="93327862" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 42 білі зима (MW5007)</name>
@@ -948,6 +1274,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="93327864" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 43 білі зима (MW5007)</name>
@@ -955,6 +1283,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="93327872" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 44 білі зима (MW5007)</name>
@@ -962,6 +1292,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="93327874" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 45 білі зима (MW5007)</name>
@@ -969,6 +1301,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="94756625" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні кеди Stilli 41 зима (MW5049)</name>
@@ -976,6 +1310,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="94756628" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 42 білі зима (MW5031)</name>
@@ -983,6 +1319,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="94756630" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кеди Stilli 43 білі зима (MW5031)</name>
@@ -990,6 +1328,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="94756631" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>8</stock_quantity>
         <name>Чоловічі кеди Stilli 44 білі зима (MW5031)</name>
@@ -997,6 +1337,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="94756632" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 45 білі зима (MW5031)</name>
@@ -1004,6 +1346,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100002212" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 41 чорні демісезонні (5699)</name>
@@ -1011,6 +1355,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100002235" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 42 чорні демісезонні (5699)</name>
@@ -1018,6 +1364,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100002238" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 43 чорні демісезонні (5699)</name>
@@ -1025,6 +1373,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100002242" available="false">
+        <price>1200</price>
+        <price_old>1850</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 44 чорні демісезонні (5699)</name>
@@ -1032,6 +1383,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100002246" available="true">
+        <price>1200</price>
+        <price_old>1850</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 45 чорні демісезонні (5699)</name>
@@ -1039,6 +1393,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100002248" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 41 чорні демісезонні (5700)</name>
@@ -1046,6 +1402,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100002256" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 42 чорні демісезонні (5700)</name>
@@ -1053,6 +1411,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100002258" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 43 чорні демісезонні (5700)</name>
@@ -1060,6 +1420,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100002287" available="true">
+        <price>1200</price>
+        <price_old>1850</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 44 чорні демісезонні (5700)</name>
@@ -1067,6 +1430,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100002298" available="false">
+        <price>1850</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Sen. Dini 45 чорні демісезонні (5700)</name>
@@ -1074,6 +1439,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100002818" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 40 білі демісезонні (5751)</name>
@@ -1081,6 +1448,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="100002824" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 41 білі демісезонні (5751)</name>
@@ -1088,6 +1457,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100002825" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 42 білі демісезонні (5751)</name>
@@ -1095,6 +1466,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100002829" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 43 білі демісезонні (5751)</name>
@@ -1102,6 +1475,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100002831" available="true">
+        <price>1000</price>
+        <price_old>1600</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Violeta 44 білі демісезонні (5751)</name>
@@ -1109,6 +1485,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100002833" available="false">
+        <price>1600</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Violeta 45 білі демісезонні (5751)</name>
@@ -1116,6 +1494,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100008492" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 40 білі демісезонні (5648)</name>
@@ -1123,6 +1503,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="100008508" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 41 білі демісезонні (5648)</name>
@@ -1130,6 +1512,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100008510" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 42 білі демісезонні (5648)</name>
@@ -1137,6 +1521,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100008512" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 43 білі демісезонні (5648)</name>
@@ -1144,6 +1530,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100008513" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 44 білі демісезонні (5648)</name>
@@ -1151,6 +1539,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100008516" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 45 білі демісезонні (5648)</name>
@@ -1158,6 +1548,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100008536" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 40 біло-чорні демісезонні (5649)</name>
@@ -1165,6 +1557,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="100008549" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 41 біло-чорні демісезонні (5649)</name>
@@ -1172,6 +1566,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100008551" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 42 біло-чорні демісезонні (5649)</name>
@@ -1179,6 +1575,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100008553" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 43 біло-чорні демісезонні (5649)</name>
@@ -1186,6 +1584,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100008555" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 44 біло-чорні демісезонні (5649)</name>
@@ -1193,6 +1593,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100008558" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 45 біло-чорні демісезонні (5649)</name>
@@ -1200,6 +1602,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100008561" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 40 чорні демісезонні (5650)</name>
@@ -1207,6 +1611,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="100008571" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 41 чорні демісезонні (5650)</name>
@@ -1214,6 +1620,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100008572" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 42 чорні демісезонні (5650)</name>
@@ -1221,6 +1629,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100008574" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 43 чорні демісезонні (5650)</name>
@@ -1228,6 +1638,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100008576" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 44 чорні демісезонні (5650)</name>
@@ -1235,6 +1647,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100008578" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 45 чорні демісезонні (5650)</name>
@@ -1242,6 +1656,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100008579" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 40 чорні демісезонні (5651)</name>
@@ -1249,6 +1665,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="100009251" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 41 чорні демісезонні (5651)</name>
@@ -1256,6 +1674,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100009482" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 42 чорні демісезонні (5651)</name>
@@ -1263,6 +1683,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100009840" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 43 чорні демісезонні (5651)</name>
@@ -1270,6 +1692,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100010224" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 44 чорні демісезонні (5651)</name>
@@ -1277,6 +1701,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100010461" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки YZY Air Max 45 чорні демісезонні (5651)</name>
@@ -1284,6 +1710,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="115671817" available="true">
+        <price>1100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Violeta 44 білі літні (5782)</name>
@@ -1291,6 +1719,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="118268618" available="true">
+        <price>2000</price>
+        <price_old>1800</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Stilli 40 білі демісезонні (5734)</name>
@@ -1298,6 +1729,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268624" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 40 чорні демісезонні (5733)</name>
@@ -1305,6 +1738,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268647" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 40 білі демісезонні (5735)</name>
@@ -1312,6 +1747,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268655" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 40 бежеві демісезонні (5736)</name>
@@ -1319,6 +1756,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268657" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 40 чорні демісезонні (5737)</name>
@@ -1326,6 +1765,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268666" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 40 чорні демісезонні (5731)</name>
@@ -1333,6 +1775,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268678" available="true">
+        <price>1600</price>
+        <price_old>2150</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 40 бежеві демісезонні (5732)</name>
@@ -1340,6 +1785,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268681" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 40 чорні літні (5723)</name>
@@ -1347,6 +1795,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="118268692" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Stilli 44 чорні літні (5723)</name>
@@ -1354,6 +1805,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="118268695" available="true">
+        <price>1300</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Stilli 46 чорні літні (5723)</name>
@@ -1361,6 +1815,9 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="121696549" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі туфлі Stilli 42 сірі зима (MW5012)</name>
@@ -1368,6 +1825,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="121696550" available="true">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі туфлі Stilli 43 сірі зима (MW5012)</name>
@@ -1375,6 +1835,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="121696551" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі туфлі Stilli 44 сірі зима (MW5012)</name>
@@ -1382,6 +1845,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="121696552" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі туфлі Stilli 45 сірі зима (MW5012)</name>
@@ -1389,6 +1855,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="121696553" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 41 сірі зима (MW5013)</name>
@@ -1396,6 +1865,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="121696555" available="true">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 42 сірі зима (MW5013)</name>
@@ -1403,6 +1875,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="121696558" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 43 сірі зима (MW5013)</name>
@@ -1410,6 +1885,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="121696560" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 44 сірі зима (MW5013)</name>
@@ -1417,6 +1895,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="121696562" available="false">
+        <price>800</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 45 сірі зима (MW5013)</name>
@@ -1424,6 +1905,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="121698061" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 40 бежеві демісезонні (5739)</name>
@@ -1431,6 +1914,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="121698071" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>8</stock_quantity>
         <name>Чоловічі кросівки Dest 41 бежеві демісезонні (5739)</name>
@@ -1438,6 +1923,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="121698073" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 42 бежеві демісезонні (5739)</name>
@@ -1445,6 +1932,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="121698077" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 43 бежеві демісезонні (5739)</name>
@@ -1452,6 +1941,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="121698078" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 44 бежеві демісезонні (5739)</name>
@@ -1459,6 +1950,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="121698080" available="true">
+        <price>2100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Dest 40 бежеві демісезонні (5829)</name>
@@ -1466,6 +1959,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="121698085" available="true">
+        <price>2100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі високі кросівки Dest 41 бежеві демісезонні (5829)</name>
@@ -1473,6 +1968,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="121698089" available="true">
+        <price>2100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі високі кросівки Dest 42 бежеві демісезонні (5829)</name>
@@ -1480,6 +1977,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="121698090" available="false">
+        <price>2100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 43 бежеві демісезонні (5829)</name>
@@ -1487,6 +1986,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="121698091" available="true">
+        <price>2100</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі високі кросівки Dest 44 бежеві демісезонні (5829)</name>
@@ -1494,6 +1995,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127472997" available="true">
+        <price>1000</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 40 сірі демісезонні (5730)</name>
@@ -1501,6 +2005,9 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="127473424" available="true">
+        <price>1000</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 41 сірі демісезонні (5730)</name>
@@ -1508,6 +2015,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127473426" available="true">
+        <price>1000</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Dest 42 сірі демісезонні (5730)</name>
@@ -1515,6 +2025,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127473428" available="true">
+        <price>1000</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі кросівки Dest 43 сірі демісезонні (5730)</name>
@@ -1522,6 +2035,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127473434" available="true">
+        <price>1000</price>
+        <price_old>1700</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 44 сірі демісезонні (5730)</name>
@@ -1529,6 +2045,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="135031271" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 45 темно-сірі демісезонні (5741)</name>
@@ -1536,6 +2054,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="143413879" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 41 чорні літні (5726)</name>
@@ -1543,6 +2064,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="143413880" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 42 чорні літні (5726)</name>
@@ -1550,6 +2074,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="143413881" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 43 чорні літні (5726)</name>
@@ -1557,6 +2084,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="143413882" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Dest 44 чорні літні (5726)</name>
@@ -1564,6 +2094,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="143413883" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кросівки Dest 45 чорні літні (5726)</name>
@@ -1571,6 +2104,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="143413885" available="true">
+        <price>1500</price>
+        <price_old>1900</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Dest 46 чорні літні (5726)</name>
@@ -1578,6 +2114,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="152931167" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Leitte 41 сірі демісезонні (5949)</name>
@@ -1585,6 +2123,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152932721" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Leitte 42 сірі демісезонні (5949)</name>
@@ -1592,6 +2132,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152932724" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Leitte 43 сірі демісезонні (5949)</name>
@@ -1599,6 +2141,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152932728" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Leitte 44 сірі демісезонні (5949)</name>
@@ -1606,6 +2150,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152932731" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Leitte 45 сірі демісезонні (5949)</name>
@@ -1613,6 +2159,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152932855" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Leitte 46 сірі демісезонні (5949)</name>
@@ -1620,6 +2168,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="152932928" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Leitte 41 чорні демісезонні (5950)</name>
@@ -1627,6 +2177,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152932937" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Leitte 42 чорні демісезонні (5950)</name>
@@ -1634,6 +2186,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152932939" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Leitte 43 чорні демісезонні (5950)</name>
@@ -1641,6 +2195,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152932943" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Leitte 44 чорні демісезонні (5950)</name>
@@ -1648,6 +2204,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152932948" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Leitte 45 чорні демісезонні (5950)</name>
@@ -1655,6 +2213,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152932950" available="false">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Leitte 46 чорні демісезонні (5950)</name>
@@ -1662,6 +2222,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="152932969" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Vegas 41 чорні демісезонні (5951)</name>
@@ -1669,6 +2231,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152932979" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Vegas 42 чорні демісезонні (5951)</name>
@@ -1676,6 +2240,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152932981" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Vegas 43 чорні демісезонні (5951)</name>
@@ -1683,6 +2249,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152932982" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Vegas 44 чорні демісезонні (5951)</name>
@@ -1690,6 +2258,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152932984" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Vegas 45 чорні демісезонні (5951)</name>
@@ -1697,6 +2267,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152932992" available="true">
+        <price>2300</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кросівки Vegas 46 чорні демісезонні (5951)</name>
@@ -1704,6 +2276,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="152933035" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні кеди Stilli 42 зима (MW5049)</name>
@@ -1711,6 +2285,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152933038" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі чорні кеди Stilli 43 зима (MW5049)</name>
@@ -1718,6 +2294,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152933039" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Чоловічі чорні кеди Stilli 44 зима (MW5049)</name>
@@ -1725,6 +2303,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152933040" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні кеди Stilli 45 зима (MW5049)</name>
@@ -1732,6 +2312,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152939984" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі високі кросівки Dest 41 білі із чорним зима (MW5051)</name>
@@ -1739,20 +2321,26 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152939987" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі високі кросівки Dest 42 білі із чорним зима (MW5051)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">42</param>
       </offer>
-      <offer id="152939990" available="true">
+      <offer id="152939990" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 43 білі із чорним зима (MW5051)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">43</param>
       </offer>
       <offer id="152940285" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Dest 44 білі із чорним зима (MW5051)</name>
@@ -1760,6 +2348,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152940291" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Dest 40 біло-чорно-сірі зима (MW5054)</name>
@@ -1767,6 +2357,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="152940605" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі високі кросівки Dest 41 біло-чорно-сірі зима (MW5054)</name>
@@ -1774,6 +2366,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152940608" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі високі кросівки Dest 42 біло-чорно-сірі зима (MW5054)</name>
@@ -1781,6 +2375,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152940610" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 43 біло-чорно-сірі зима (MW5054)</name>
@@ -1788,6 +2384,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152940614" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 44 біло-чорно-сірі зима (MW5054)</name>
@@ -1795,6 +2393,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="156358245" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кросівки Dest 41 чорні демісезонні (5740)</name>
@@ -1802,6 +2402,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156366452" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
         <stock_quantity>13</stock_quantity>
         <name>Чоловічі кросівки Dest 43 чорні демісезонні (5740)</name>
@@ -1809,13 +2411,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156374682" available="true">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Dest 45 біло-чорно-сірі зима (MW5054)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">45</param>
       </offer>
       <offer id="156374686" available="false">
+        <price>2150</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 46 біло-чорно-сірі зима (MW5054)</name>
@@ -1823,6 +2429,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="156374696" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 41 білі із сірим зима (MW5060)</name>
@@ -1830,20 +2438,26 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156374803" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 41 зима (MW5071)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="156374807" available="true">
+      <offer id="156374807" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 42 зима (MW5071)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
       <offer id="156374809" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 43 зима (MW5071)</name>
@@ -1851,13 +2465,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156374811" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 44 зима (MW5071)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="156374812" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 45 зима (MW5071)</name>
@@ -1865,6 +2483,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="156374815" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 41 зима (MW5072)</name>
@@ -1872,6 +2492,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156374824" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 42 зима (MW5072)</name>
@@ -1879,6 +2501,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="156375020" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 43 зима (MW5072)</name>
@@ -1886,6 +2510,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156375022" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 44 зима (MW5072)</name>
@@ -1893,6 +2519,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="156375024" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 45 зима (MW5072)</name>
@@ -1900,6 +2528,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="156375030" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі коричневі замшеві лофери Stilli 41 зима (MW5073)</name>
@@ -1907,6 +2537,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156375054" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі коричневі замшеві лофери Stilli 42 зима (MW5073)</name>
@@ -1914,6 +2546,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="156375055" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі коричневі замшеві лофери Stilli 43 зима (MW5073)</name>
@@ -1921,6 +2555,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156375058" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі коричневі замшеві лофери Stilli 44 зима (MW5073)</name>
@@ -1928,13 +2564,17 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="156375062" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі коричневі замшеві лофери Stilli 45 зима (MW5073)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">45</param>
       </offer>
       <offer id="156375064" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 41 зима (MW5074)</name>
@@ -1942,13 +2582,17 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156375077" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 42 зима (MW5074)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
       <offer id="156375078" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 43 зима (MW5074)</name>
@@ -1956,13 +2600,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156375083" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 44 зима (MW5074)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="156375086" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 45 зима (MW5074)</name>
@@ -1970,6 +2618,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="156375089" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 41 зима (MW5076)</name>
@@ -1977,6 +2627,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156375108" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 42 зима (MW5076)</name>
@@ -1984,6 +2636,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="156375113" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 43 зима (MW5076)</name>
@@ -1991,6 +2645,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156375117" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 44 зима (MW5076)</name>
@@ -1998,6 +2654,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="156375119" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 45 зима (MW5076)</name>
@@ -2005,6 +2663,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="156375129" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі коричневі замшеві черевики Stilli 41 зима (MW5075)</name>
@@ -2012,6 +2672,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="156375137" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі коричневі замшеві черевики Stilli 42 зима (MW5075)</name>
@@ -2019,6 +2681,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="156375138" available="false">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі коричневі замшеві черевики Stilli 43 зима (MW5075)</name>
@@ -2026,6 +2690,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="156375141" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі коричневі замшеві черевики Stilli 44 зима (MW5075)</name>
@@ -2033,13 +2699,17 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="156375142" available="true">
+        <price>2700</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name>Чоловічі коричневі замшеві черевики Stilli 45 зима (MW5075)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">45</param>
       </offer>
       <offer id="156579125" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 білі зима (MW5031)</name>
@@ -2047,6 +2717,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="69368929" available="false">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Navigator 41 чорні демісезонні (5802)</name>
@@ -2054,6 +2726,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="69368933" available="false">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Navigator 42 чорні демісезонні (5802)</name>
@@ -2061,6 +2735,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="69368935" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Navigator 43 чорні демісезонні (5802)</name>
@@ -2068,6 +2744,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="69368937" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кеди Navigator 44 чорні демісезонні (5802)</name>
@@ -2075,6 +2753,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="69368938" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Navigator 45 чорні демісезонні (5802)</name>
@@ -2082,6 +2762,9 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="80334943" available="true">
+        <price>1400</price>
+        <price_old>1750</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Violeta 40 чорні демісезонні (5483)</name>
@@ -2089,6 +2772,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="80334948" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Violeta 41 чорні демісезонні (5483)</name>
@@ -2096,6 +2781,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="80334949" available="true">
+        <price>1400</price>
+        <price_old>1750</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Violeta 42 чорні демісезонні (5483)</name>
@@ -2103,6 +2791,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="80334950" available="true">
+        <price>1400</price>
+        <price_old>1750</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Violeta 43 чорні демісезонні (5483)</name>
@@ -2110,6 +2801,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="80334952" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Violeta 44 чорні демісезонні (5483)</name>
@@ -2117,6 +2810,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="80334953" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Violeta 45 чорні демісезонні (5483)</name>
@@ -2124,6 +2819,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="88195835" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 білі демісезонні (5533)</name>
@@ -2131,6 +2828,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="88195839" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 білі демісезонні (5533)</name>
@@ -2138,6 +2837,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="88195840" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 білі демісезонні (5533)</name>
@@ -2145,6 +2846,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="88195841" available="true">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 44 білі демісезонні (5533)</name>
@@ -2152,6 +2856,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="88195842" available="true">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 45 білі демісезонні (5533)</name>
@@ -2159,6 +2866,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100003258" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5644)</name>
@@ -2166,6 +2875,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100003271" available="true">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5644)</name>
@@ -2173,6 +2885,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100003273" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5644)</name>
@@ -2180,6 +2894,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100003274" available="true">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5644)</name>
@@ -2187,6 +2904,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100003276" available="true">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5644)</name>
@@ -2194,6 +2914,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="100012215" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5684)</name>
@@ -2201,6 +2923,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="100012241" available="true">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5684)</name>
@@ -2208,6 +2933,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="100012246" available="false">
+        <price>1550</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5684)</name>
@@ -2215,6 +2942,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="100012248" available="true">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5684)</name>
@@ -2222,6 +2952,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="100012249" available="false">
+        <price>1000</price>
+        <price_old>1550</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5684)</name>
@@ -2229,6 +2962,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="127472634" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі масивні кеди Dest 40 білі демісезонні (5728)</name>
@@ -2236,6 +2971,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="127472693" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі масивні кеди Dest 41 білі демісезонні (5728)</name>
@@ -2243,6 +2980,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127472695" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі масивні кеди Dest 42 білі демісезонні (5728)</name>
@@ -2250,6 +2989,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127472700" available="false">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі масивні кеди Dest 43 білі демісезонні (5728)</name>
@@ -2257,6 +2998,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127472702" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі масивні кеди Dest 44 білі демісезонні (5728)</name>
@@ -2264,6 +3007,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127472706" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі масивні кеди Dest 40 чорні демісезонні (5729)</name>
@@ -2271,6 +3016,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="127472717" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі масивні кеди Dest 41 чорні демісезонні (5729)</name>
@@ -2278,6 +3025,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127472719" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі масивні кеди Dest 42 чорні демісезонні (5729)</name>
@@ -2285,6 +3034,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127472722" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі масивні кеди Dest 43 чорні демісезонні (5729)</name>
@@ -2292,6 +3043,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127472724" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі масивні кеди Dest 44 чорні демісезонні (5729)</name>
@@ -2299,6 +3052,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127473436" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Dest 40 білі з чорним демісезонні (5738)</name>
@@ -2306,6 +3061,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="127473462" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кеди Dest 41 білі з чорним демісезонні (5738)</name>
@@ -2313,6 +3070,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127473471" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Чоловічі кеди Dest 42 білі з чорним демісезонні (5738)</name>
@@ -2320,6 +3079,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127473485" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Чоловічі кеди Dest 43 білі з чорним демісезонні (5738)</name>
@@ -2327,6 +3088,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127473509" available="true">
+        <price>1800</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Dest 44 білі з чорним демісезонні (5738)</name>
@@ -2334,6 +3097,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127473513" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 білі демісезонні (5807)</name>
@@ -2341,6 +3106,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127473663" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 білі демісезонні (5807)</name>
@@ -2348,6 +3115,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127473668" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 білі демісезонні (5807)</name>
@@ -2355,6 +3124,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127473671" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 44 білі демісезонні (5807)</name>
@@ -2362,6 +3133,9 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127473673" available="true">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 45 білі демісезонні (5807)</name>
@@ -2369,6 +3143,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="127473678" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5831)</name>
@@ -2376,6 +3152,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127474501" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5831)</name>
@@ -2383,6 +3161,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127474504" available="false">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5831)</name>
@@ -2390,6 +3171,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127474505" available="true">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5831)</name>
@@ -2397,6 +3181,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127474509" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5831)</name>
@@ -2404,6 +3190,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="127474512" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5832)</name>
@@ -2411,6 +3199,9 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="127474523" available="false">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5832)</name>
@@ -2418,6 +3209,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="127474525" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5832)</name>
@@ -2425,6 +3218,9 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="127474527" available="false">
+        <price>1000</price>
+        <price_old>1650</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5832)</name>
@@ -2432,6 +3228,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="127474530" available="false">
+        <price>1650</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5832)</name>
@@ -2439,6 +3237,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="133849905" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди натуральна шкіра Stilli 41 коричневі демісезонні (5877)</name>
@@ -2446,6 +3246,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="133849919" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди натуральна шкіра Stilli 42 коричневі демісезонні (5877)</name>
@@ -2453,6 +3255,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="133849920" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди натуральна шкіра Stilli 43 коричневі демісезонні (5877)</name>
@@ -2460,6 +3264,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="133849921" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди натуральна шкіра Stilli 44 коричневі демісезонні (5877)</name>
@@ -2467,6 +3273,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="133849923" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди натуральна шкіра Stilli 45 коричневі демісезонні (5877)</name>
@@ -2474,6 +3282,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="135047710" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 білі демісезонні (5847)</name>
@@ -2481,6 +3291,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="135047718" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 білі демісезонні (5847)</name>
@@ -2488,6 +3300,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="135047720" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 білі демісезонні (5847)</name>
@@ -2495,6 +3309,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="135047722" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 44 білі демісезонні (5847)</name>
@@ -2502,6 +3318,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="135047723" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 45 білі демісезонні (5847)</name>
@@ -2509,6 +3327,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="135047724" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5846)</name>
@@ -2516,6 +3336,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="135047845" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5846)</name>
@@ -2523,6 +3345,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="135047849" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5846)</name>
@@ -2530,6 +3354,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="135047851" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5846)</name>
@@ -2537,6 +3363,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="135047853" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5846)</name>
@@ -2544,6 +3372,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="135047855" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5943)</name>
@@ -2551,6 +3381,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="135047867" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5943)</name>
@@ -2558,6 +3390,9 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="135047871" available="true">
+        <price>1750</price>
+        <price_old>1750</price_old>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5943)</name>
@@ -2565,6 +3400,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="135047873" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5943)</name>
@@ -2572,6 +3409,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="135047874" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5943)</name>
@@ -2579,6 +3418,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="135047875" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5808)</name>
@@ -2586,6 +3427,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="135047887" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5808)</name>
@@ -2593,6 +3436,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="135047889" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5808)</name>
@@ -2600,6 +3445,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="135047892" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5808)</name>
@@ -2607,6 +3454,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="135047893" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5808)</name>
@@ -2614,6 +3463,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="142105922" available="false">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Navigator 41 чорні демісезонні (5837)</name>
@@ -2621,6 +3472,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="142105929" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Navigator 42 чорні демісезонні (5837)</name>
@@ -2628,6 +3481,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="142105930" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Navigator 43 чорні демісезонні (5837)</name>
@@ -2635,6 +3490,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="142105934" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Navigator 44 чорні демісезонні (5837)</name>
@@ -2642,6 +3499,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="142105935" available="true">
+        <price>1425</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Чоловічі кеди Navigator 45 чорні демісезонні (5837)</name>
@@ -2649,6 +3508,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152930060" available="false">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Чоловічі кеди Stilli 41 чорні демісезонні (5944)</name>
@@ -2656,6 +3517,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152930144" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Stilli 42 чорні демісезонні (5944)</name>
@@ -2663,6 +3526,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152930147" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Чоловічі кеди Stilli 43 чорні демісезонні (5944)</name>
@@ -2670,6 +3535,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152930152" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 44 чорні демісезонні (5944)</name>
@@ -2677,6 +3544,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152930154" available="true">
+        <price>1750</price>
+        <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Чоловічі кеди Stilli 45 чорні демісезонні (5944)</name>
@@ -2684,6 +3553,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="130630936" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>18</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 41 (5862)</name>
@@ -2691,6 +3562,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="130630969" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>19</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 42 (5862)</name>
@@ -2698,20 +3571,26 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="130630980" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 43 (5862)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
       </offer>
       <offer id="130630986" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 44 (5862)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="130630987" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>8</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 45 (5862)</name>
@@ -2719,6 +3598,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="130631291" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 40 (5859)</name>
@@ -2726,6 +3607,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="130631317" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 41 (5859)</name>
@@ -2733,6 +3616,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="130631318" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 42 (5859)</name>
@@ -2740,6 +3625,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="130631321" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 43 (5859)</name>
@@ -2747,6 +3634,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="130631324" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 44 (5859)</name>
@@ -2754,6 +3643,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="130631329" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі сірі замшеві 45 (5859)</name>
@@ -2761,6 +3652,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="133849275" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 40 (5879)</name>
@@ -2768,6 +3661,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="133849280" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 41 (5879)</name>
@@ -2775,6 +3670,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="133849281" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 42 (5879)</name>
@@ -2782,6 +3679,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="133849282" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 43 (5879)</name>
@@ -2789,6 +3688,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="133849283" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 44 (5879)</name>
@@ -2796,6 +3697,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="133849284" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі сині замшеві на масивній підошві 45 (5879)</name>
@@ -2803,13 +3706,17 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="136225329" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра на білій підошві 41 (5894)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
       <offer id="136225352" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>12</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра на білій підошві 42 (5894)</name>
@@ -2817,6 +3724,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="136225355" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>12</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра на білій підошві 43 (5894)</name>
@@ -2824,13 +3733,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="136225357" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра на білій підошві 44 (5894)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="136225359" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра на білій підошві 45 (5894)</name>
@@ -2838,6 +3751,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="136225460" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 40 (5937)</name>
@@ -2845,6 +3760,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="136225473" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 41 (5937)</name>
@@ -2852,6 +3769,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="136225607" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 42 (5937)</name>
@@ -2859,6 +3778,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="136225831" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 43 (5937)</name>
@@ -2866,6 +3787,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="136225832" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 44 (5937)</name>
@@ -2873,6 +3796,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="136225837" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 45 (5937)</name>
@@ -2880,6 +3805,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="136225840" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 40 (5939)</name>
@@ -2887,6 +3814,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="136225852" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 41 (5939)</name>
@@ -2894,6 +3823,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="136225855" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 42 (5939)</name>
@@ -2901,6 +3832,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="136225858" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 43 (5939)</name>
@@ -2908,6 +3841,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="136225899" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 44 (5939)</name>
@@ -2915,6 +3850,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="136225901" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 45 (5939)</name>
@@ -2922,6 +3859,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="138297354" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 40 (5941)</name>
@@ -2929,6 +3868,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="138297370" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 41 (5941)</name>
@@ -2936,6 +3877,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="138297371" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 42 (5941)</name>
@@ -2943,6 +3886,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="138297374" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 43 (5941)</name>
@@ -2950,6 +3895,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="138297377" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 44 (5941)</name>
@@ -2957,6 +3904,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="138297378" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 45 (5941)</name>
@@ -2964,13 +3913,17 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="138297379" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Лофери чоловічі блакитні натуральна замша на білій підошві 41 (5907)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
       <offer id="138297416" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>10</stock_quantity>
         <name>Лофери чоловічі блакитні натуральна замша на білій підошві 42 (5907)</name>
@@ -2978,6 +3931,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="138297417" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>10</stock_quantity>
         <name>Лофери чоловічі блакитні натуральна замша на білій підошві 43 (5907)</name>
@@ -2985,13 +3940,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="138297419" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name>Лофери чоловічі блакитні натуральна замша на білій підошві 44 (5907)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="138297420" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі блакитні натуральна замша на білій підошві 45 (5907)</name>
@@ -2999,6 +3958,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="138297421" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 40 (5908)</name>
@@ -3006,6 +3967,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="138297428" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 41 (5908)</name>
@@ -3013,6 +3976,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="138297429" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 42 (5908)</name>
@@ -3020,6 +3985,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="138297430" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 43 (5908)</name>
@@ -3027,6 +3994,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="138297431" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 44 (5908)</name>
@@ -3034,6 +4003,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="138297432" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 45 (5908)</name>
@@ -3041,6 +4012,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="140704306" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра з перфорацією 41 (5910)</name>
@@ -3048,6 +4021,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="140704325" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра з перфорацією 42 (5910)</name>
@@ -3055,6 +4030,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="140704328" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра з перфорацією 43 (5910)</name>
@@ -3062,6 +4039,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="140704330" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра з перфорацією 44 (5910)</name>
@@ -3069,6 +4048,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="140704335" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні натуральна шкіра з перфорацією 45 (5910)</name>
@@ -3076,6 +4057,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="140704382" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 40 (5913)</name>
@@ -3083,6 +4066,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="140704391" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 41 (5913)</name>
@@ -3090,6 +4075,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="140704437" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 42 (5913)</name>
@@ -3097,6 +4084,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="140704439" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 43 (5913)</name>
@@ -3104,6 +4093,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="140704440" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 44 (5913)</name>
@@ -3111,6 +4102,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="140704442" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 45 (5913)</name>
@@ -3118,6 +4111,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="140704443" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 46 (5913)</name>
@@ -3125,6 +4120,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="140704445" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 47 (5913)</name>
@@ -3132,6 +4129,8 @@
         <param name="Розмір">47</param>
       </offer>
       <offer id="140704447" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 48 (5913)</name>
@@ -3139,6 +4138,8 @@
         <param name="Розмір">48</param>
       </offer>
       <offer id="141236734" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 40 (5914)</name>
@@ -3146,6 +4147,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="141236747" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 41 (5914)</name>
@@ -3153,6 +4156,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="141236748" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 42 (5914)</name>
@@ -3160,6 +4165,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="141236751" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 43 (5914)</name>
@@ -3167,6 +4174,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="141236753" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 44 (5914)</name>
@@ -3174,6 +4183,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="141236757" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі бежеві замшеві Ufopp 45 (5914)</name>
@@ -3181,6 +4192,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="142105638" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 40 (5917)</name>
@@ -3188,6 +4201,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="142105641" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 41 (5917)</name>
@@ -3195,6 +4210,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="142105646" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 42 (5917)</name>
@@ -3202,6 +4219,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="142105648" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 43 (5917)</name>
@@ -3209,6 +4228,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="142105649" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 44 (5917)</name>
@@ -3216,6 +4237,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="142105650" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 45 (5917)</name>
@@ -3223,6 +4246,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="142105669" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 40 (5918)</name>
@@ -3230,6 +4255,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="142105674" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 41 (5918)</name>
@@ -3237,6 +4264,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="142105675" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 42 (5918)</name>
@@ -3244,6 +4273,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="142105677" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 43 (5918)</name>
@@ -3251,6 +4282,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="142105678" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 44 (5918)</name>
@@ -3258,6 +4291,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="142105680" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 45 (5918)</name>
@@ -3265,6 +4300,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="142105681" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 40 (5919)</name>
@@ -3272,6 +4309,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="142105686" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 41 (5919)</name>
@@ -3279,6 +4318,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="142105688" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 42 (5919)</name>
@@ -3286,6 +4327,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="142105689" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 43 (5919)</name>
@@ -3293,6 +4336,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="142105690" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 44 (5919)</name>
@@ -3300,6 +4345,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="142105691" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 45 (5919)</name>
@@ -3307,6 +4354,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="144516956" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 40 (5924)</name>
@@ -3314,6 +4363,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="144516963" available="false">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 41 (5924)</name>
@@ -3321,6 +4372,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="144516965" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 42 (5924)</name>
@@ -3328,6 +4381,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="144516966" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 43 (5924)</name>
@@ -3335,6 +4390,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="144516967" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 44 (5924)</name>
@@ -3342,6 +4399,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="144516968" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 45 (5924)</name>
@@ -3349,6 +4408,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="144516969" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 46 (5924)</name>
@@ -3356,6 +4417,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="144516970" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 47 (5924)</name>
@@ -3363,6 +4426,8 @@
         <param name="Розмір">47</param>
       </offer>
       <offer id="144516971" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі сірі з еко шкіри 48 (5924)</name>
@@ -3370,6 +4435,8 @@
         <param name="Розмір">48</param>
       </offer>
       <offer id="145435239" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі чорні з еко шкіри 39 (5913)</name>
@@ -3377,6 +4444,8 @@
         <param name="Розмір">39</param>
       </offer>
       <offer id="146162399" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 40 (5921)</name>
@@ -3384,6 +4453,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="146162411" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі темно-сірі замшеві Ufopp 41 (5922)</name>
@@ -3391,6 +4462,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162412" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі темно-сірі замшеві Ufopp 42 (5922)</name>
@@ -3398,6 +4471,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162414" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі темно-сірі замшеві Ufopp 43 (5922)</name>
@@ -3405,6 +4480,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162415" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі темно-сірі замшеві Ufopp 44 (5922)</name>
@@ -3412,6 +4489,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162416" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі темно-сірі замшеві Ufopp 45 (5922)</name>
@@ -3419,6 +4498,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="146162431" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 41 (5921)</name>
@@ -3426,6 +4507,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162432" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 42 (5921)</name>
@@ -3433,6 +4516,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162434" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 43 (5921)</name>
@@ -3440,6 +4525,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162435" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 44 (5921)</name>
@@ -3447,6 +4534,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162436" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні замшеві Ufopp 45 (5921)</name>
@@ -3454,6 +4543,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="146162438" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 40 (5930)</name>
@@ -3461,6 +4552,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="146162444" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 41 (5930)</name>
@@ -3468,6 +4561,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162446" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 42 (5930)</name>
@@ -3475,6 +4570,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162447" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 43 (5930)</name>
@@ -3482,6 +4579,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162449" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>2</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 44 (5930)</name>
@@ -3489,6 +4588,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162452" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>1</stock_quantity>
         <name>Лофери чоловічі коричневі замшеві Ufopp 45 (5930)</name>
@@ -3496,13 +4597,17 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="146162462" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 41 (5931)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162589" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>16</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 42 (5931)</name>
@@ -3510,6 +4615,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162592" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>16</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 43 (5931)</name>
@@ -3517,13 +4624,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162593" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 44 (5931)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162597" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>7</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 45 (5931)</name>
@@ -3531,6 +4642,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="146162599" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>19</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 41 (5932)</name>
@@ -3538,20 +4651,26 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162608" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 42 (5932)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162609" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>20</stock_quantity>
+        <stock_quantity>19</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 43 (5932)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162611" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>10</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 44 (5932)</name>
@@ -3559,6 +4678,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162613" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>11</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 45 (5932)</name>
@@ -3566,13 +4687,17 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="146162638" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <name>Лофери чоловічі чорні з натуральної замші 41 (5935)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
       <offer id="146162644" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>14</stock_quantity>
         <name>Лофери чоловічі чорні з натуральної замші 42 (5935)</name>
@@ -3580,6 +4705,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="146162646" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>15</stock_quantity>
         <name>Лофери чоловічі чорні з натуральної замші 43 (5935)</name>
@@ -3587,13 +4714,17 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="146162648" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>14</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <name>Лофери чоловічі чорні з натуральної замші 44 (5935)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
       </offer>
       <offer id="146162650" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі чорні з натуральної замші 45 (5935)</name>
@@ -3601,6 +4732,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152929526" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 40 (5942)</name>
@@ -3608,6 +4741,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="152929532" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 41 (5942)</name>
@@ -3615,6 +4750,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152929533" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 42 (5942)</name>
@@ -3622,6 +4759,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152929535" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 43 (5942)</name>
@@ -3629,6 +4768,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152929537" available="true">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>3</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 44 (5942)</name>
@@ -3636,6 +4777,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152929538" available="false">
+        <price>2500</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі коричневі замшеві Ufopp 45 (5942)</name>
@@ -3643,6 +4786,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152939763" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 40 (5940)</name>
@@ -3650,6 +4795,8 @@
         <param name="Розмір">40</param>
       </offer>
       <offer id="152939769" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 41 (5940)</name>
@@ -3657,6 +4804,8 @@
         <param name="Розмір">41</param>
       </offer>
       <offer id="152939770" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>6</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 42 (5940)</name>
@@ -3664,6 +4813,8 @@
         <param name="Розмір">42</param>
       </offer>
       <offer id="152939772" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 43 (5940)</name>
@@ -3671,6 +4822,8 @@
         <param name="Розмір">43</param>
       </offer>
       <offer id="152939775" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 44 (5940)</name>
@@ -3678,6 +4831,8 @@
         <param name="Розмір">44</param>
       </offer>
       <offer id="152939776" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>4</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 45 (5940)</name>
@@ -3685,6 +4840,8 @@
         <param name="Розмір">45</param>
       </offer>
       <offer id="152939780" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 46 (5940)</name>
@@ -3692,6 +4849,8 @@
         <param name="Розмір">46</param>
       </offer>
       <offer id="152939783" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 47 (5940)</name>
@@ -3699,6 +4858,8 @@
         <param name="Розмір">47</param>
       </offer>
       <offer id="152939785" available="true">
+        <price>2000</price>
+        <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
         <stock_quantity>5</stock_quantity>
         <name>Лофери чоловічі бежеві з еко-шкіри 48 (5940)</name>
