@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-23 23:05">
+<yml_catalog date="2026-12-24 00:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -1864,12 +1864,12 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="121696555" available="true">
+      <offer id="121696555" available="false">
         <price>800</price>
         <price_old>1550</price_old>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні кеди Stilli 42 сірі зима (MW5013)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
@@ -2581,11 +2581,11 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="156375077" available="true">
+      <offer id="156375077" available="false">
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 42 зима (MW5074)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
@@ -4222,7 +4222,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 43 (5917)</name>
         <vendor>Ufopp</vendor>
         <param name="Розмір">43</param>
