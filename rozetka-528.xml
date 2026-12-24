@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-24 23:05">
+<yml_catalog date="2026-12-25 00:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -3894,11 +3894,11 @@
         <vendor>Ufopp</vendor>
         <param name="Розмір">43</param>
       </offer>
-      <offer id="138297377" available="true">
+      <offer id="138297377" available="false">
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Лофери чоловічі чорні шкіряні Ufopp 44 (5941)</name>
         <vendor>Ufopp</vendor>
         <param name="Розмір">44</param>
@@ -4191,11 +4191,11 @@
         <vendor>Ufopp</vendor>
         <param name="Розмір">45</param>
       </offer>
-      <offer id="142105638" available="true">
+      <offer id="142105638" available="false">
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Класичні кеди чоловічі чорні замшеві Ufopp 40 (5917)</name>
         <vendor>Ufopp</vendor>
         <param name="Розмір">40</param>
