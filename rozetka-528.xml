@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-24 17:05">
+<yml_catalog date="2026-12-24 18:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -2338,11 +2338,11 @@
         <vendor>Dest</vendor>
         <param name="Розмір">43</param>
       </offer>
-      <offer id="152940285" available="true">
+      <offer id="152940285" available="false">
         <price>2150</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі високі кросівки Dest 44 білі із чорним зима (MW5051)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">44</param>
@@ -2603,7 +2603,7 @@
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Чоловічі чорні замшеві лофери Stilli 44 зима (MW5074)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
@@ -2648,7 +2648,7 @@
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 44 зима (MW5076)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
@@ -3583,7 +3583,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 44 (5862)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
