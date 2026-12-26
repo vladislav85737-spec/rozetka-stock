@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-26 13:05">
+<yml_catalog date="2026-12-26 14:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -142,11 +142,11 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
-      <offer id="68943275" available="true">
+      <offer id="68943275" available="false">
         <price>1850</price>
         <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Stilli 43 чорні демісезонні (5672)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
@@ -3574,7 +3574,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>18</stock_quantity>
+        <stock_quantity>17</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 43 (5862)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
