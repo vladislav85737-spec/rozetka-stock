@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 21:05">
+<yml_catalog date="2026-12-27 22:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -225,12 +225,12 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">46</param>
       </offer>
-      <offer id="70134934" available="false">
+      <offer id="70134934" available="true">
         <price>2000</price>
         <price_old>1800</price_old>
         <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Stilli 42 білі демісезонні (5734)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
