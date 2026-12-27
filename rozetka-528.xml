@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 08:05">
+<yml_catalog date="2026-12-27 09:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -3484,7 +3484,7 @@
         <price>1425</price>
         <currencyId>UAH</currencyId>
         <categoryId>3636531</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name>Чоловічі кеди Navigator 43 чорні демісезонні (5837)</name>
         <vendor>Navigator</vendor>
         <param name="Розмір">43</param>
