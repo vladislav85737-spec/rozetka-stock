@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-28 12:05">
+<yml_catalog date="2026-12-28 13:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -1240,7 +1240,7 @@
         <price>1800</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі високі кросівки Stilli 44 білі із сірим зима (MW5060)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
@@ -2369,7 +2369,7 @@
         <price>2150</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі високі кросівки Dest 42 біло-чорно-сірі зима (MW5054)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">42</param>
@@ -2446,11 +2446,11 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="156374807" available="true">
+      <offer id="156374807" available="false">
         <price>1750</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі класичні чорні кеди Stilli 42 зима (MW5071)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
@@ -2626,20 +2626,20 @@
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="156375108" available="false">
+      <offer id="156375108" available="true">
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 42 зима (MW5076)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">42</param>
       </offer>
-      <offer id="156375113" available="false">
+      <offer id="156375113" available="true">
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 43 зима (MW5076)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
@@ -2648,7 +2648,7 @@
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 44 зима (MW5076)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
