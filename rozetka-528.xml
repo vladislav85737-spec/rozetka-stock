@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-29 00:05">
+<yml_catalog date="2026-12-29 01:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -677,12 +677,12 @@
         <vendor>Dest</vendor>
         <param name="Розмір">45</param>
       </offer>
-      <offer id="87848175" available="true">
+      <offer id="87848175" available="false">
         <price>1400</price>
         <price_old>2000</price_old>
         <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чоловічі кросівки Dest 41 білі демісезонні (5722)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">41</param>
