@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-29 16:05">
+<yml_catalog date="2026-12-29 17:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -886,7 +886,7 @@
         <price_old>2150</price_old>
         <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name>Чоловічі кросівки Dest 44 бежеві демісезонні (5732)</name>
         <vendor>Dest</vendor>
         <param name="Розмір">44</param>
@@ -2230,11 +2230,11 @@
         <vendor>Vegas</vendor>
         <param name="Розмір">41</param>
       </offer>
-      <offer id="152932979" available="false">
+      <offer id="152932979" available="true">
         <price>2300</price>
         <currencyId>UAH</currencyId>
         <categoryId>3629929</categoryId>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Чоловічі кросівки Vegas 42 чорні демісезонні (5951)</name>
         <vendor>Vegas</vendor>
         <param name="Розмір">42</param>
@@ -4645,7 +4645,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Лофери чоловічі коричневі з натуральної замші 41 (5932)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
