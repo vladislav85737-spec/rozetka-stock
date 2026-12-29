@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-29 11:05">
+<yml_catalog date="2026-12-29 12:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -1331,7 +1331,7 @@
         <price>1800</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Чоловічі кеди Stilli 44 білі зима (MW5031)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">44</param>
