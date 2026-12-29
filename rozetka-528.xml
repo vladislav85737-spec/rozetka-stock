@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-29 17:05">
+<yml_catalog date="2026-12-29 18:05">
   <shop>
     <name>Akidal Shop</name>
     <company>Akidal Shop</company>
@@ -2639,7 +2639,7 @@
         <price>2700</price>
         <currencyId>UAH</currencyId>
         <categoryId>3832911</categoryId>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Чоловічі чорні замшеві черевики Stilli 43 зима (MW5076)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">43</param>
@@ -3556,7 +3556,7 @@
         <price>2500</price>
         <currencyId>UAH</currencyId>
         <categoryId>6747439</categoryId>
-        <stock_quantity>17</stock_quantity>
+        <stock_quantity>16</stock_quantity>
         <name>Лофери чоловічі чорні натуральна замша на білій підошві 41 (5862)</name>
         <vendor>Stilli</vendor>
         <param name="Розмір">41</param>
